@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    background: #213142;
+    padding: 10px 20px;
+    border-bottom: 2px solid rgb(4, 66, 87);
+    height: 70px;
+}
+
+.nav-logo {
+    height: 50px;
+    margin-right: 30px;
+    border-radius: 5px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav li a {
+    color: #ddede5;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav li a:hover {
+    color: #b3eaca;
+    text-decoration: underline;
+}
+
+header {
+    background: #fafafa;
+    padding: 60px 15px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.main-title {
+    color: #4f5256;
+    margin-top: 0;
+    font-size: 2.5em;
+}
+
+.content-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1100px;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h3.strategy-slogan {
+    color: #3f4453;
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px 0;
+    border-bottom: 2px dashed #ccc;
+}
+
+.section-title-academy {
+    font-style: italic;
+    color: #a90808;
+    margin-top: 40px;
+    font-size: 2em;
+}
+
+.section-title-news {
+    font-style: italic;
+    color: #6f1111;
+    margin-top: 40px;
+    font-size: 2em;
+}
+
+.main-image {
+    width: 90%;
+    max-width: 1000px;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.intro-section p, .intro-text, .why-us p, .benefits-list p {
+    text-align: justify;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 10px 0 20px 0;
+    padding: 0 15px;
+}
+
+.why-us h4 {
+    color: #0056b3;
+    margin-top: 15px;
+}
+
+footer {
+    background:#213142;
+
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.copyright-text {
+    color: #f3f3f3;
+    font-size: 0.9em;
+}
